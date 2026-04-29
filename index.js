@@ -10,7 +10,7 @@ import path from 'path';
 //=========================
 // Const
 //=========================
-const baseDir = '../cves';
+const baseDir = './cves';
 const report = {};
 let totCVE = 0;
 let totIDOR = 0;
@@ -94,7 +94,7 @@ function getSeverity(cna, adp) {
   function extractFromMetrics(metrics) {
     for (const item of metrics) {
       const value = findKeyValue(item, key);
-      if (value) return value;
+      if (value) {return value;}
     }
     return undefined;
   }
@@ -165,10 +165,6 @@ function handleCve(item) {
   if (severity) {
     report[year].severities.push(severity);
   }
-
-  if (id) {
-    // report[year].ids.push(id);
-  }
 }
 
 
@@ -179,7 +175,7 @@ function calculateAvgSeverity() {
 
     const avg = severities.length > 0
       ? Number((severities.reduce((a, b) => a + b, 0) / severities.length).toFixed(2))
-      : null;
+      : 0;
 
     report[year].avgSeverity = avg;
     delete report[year].severities;
