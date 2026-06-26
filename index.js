@@ -205,7 +205,6 @@ async function main() {
 
   console.log('TOT CVE', totCVE);
   console.log('TOT IDOR', totIDOR);
-  // console.log(report);
 
   formatToTikzPicture(report);
 }
