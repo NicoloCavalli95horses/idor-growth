@@ -1,16 +1,20 @@
 {
   "name": "idor-growth",
   "version": "1.0.0",
-  "description": "",
+  "description": "Trend analysis of IDOR-related CVEs: computes yearly frequency and average severity and renders the figure in assets/img.png",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "dependencies": {
-    "JSONStream": "^1.3.5"
+    "@resvg/resvg-js": "^2.6.2",
+    "node-tikzjax": "^1.0.5"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
